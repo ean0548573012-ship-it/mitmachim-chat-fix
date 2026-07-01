@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "ניקוי צ'אטים - מתמחים טופ",
+  "version": "1.0",
+  "description": "מסתיר אוטומטית חלונות צ'אט ריקים או לא מורשים במערכת הפורום מתמחים טופ.",
+  "content_scripts": [
+    {
+      "matches": ["*://mitmachim.top/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
